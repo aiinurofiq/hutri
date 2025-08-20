@@ -1,0 +1,23 @@
+{
+  "menu": [
+    {
+      "url": "/",
+      "name": "Home",
+      "icon": "menu-icon icon-base ti tabler-smart-home",
+      "slug": "pages-home"
+    },
+    {
+      "url": "/tabel",
+      "icon": "menu-icon icon-base ti tabler-file",
+      "name": "List",
+      "slug": "tabel"
+    },
+    {
+      "url": "/scanner",
+      "name": "Scanner",
+      "icon": "menu-icon icon-base ti tabler-alert-triangle",
+      "slug": "scanner",
+      "target": "_blank"
+    }
+  ]
+}
